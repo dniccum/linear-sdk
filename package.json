@@ -18,7 +18,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "alpinejs": "^3.17.5"
+    "alpinejs": "^3.17.6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
